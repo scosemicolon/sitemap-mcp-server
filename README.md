@@ -42,7 +42,7 @@ Now we enter windsurf.com:
 
 ![image](https://github.com/user-attachments/assets/ceddad25-3549-4a2f-a053-f54c1154912b)
 
-And we get a visualization of teh sitemap:
+And we get a visualization of the sitemap:
 
 <img width="1470" alt="image" src="https://github.com/user-attachments/assets/04464315-e619-4df5-8082-a981e6437da9" />
 
